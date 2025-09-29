@@ -6,18 +6,18 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 import com.example.lab_week_06.R
 import com.example.lab_week_06.ImageLoader
-
+import com.example.lab_week_06.CatAdapter   // ✅ import CatAdapter
 
 private val FEMALE_SYMBOL = "\u2640"
 private val MALE_SYMBOL = "\u2642"
 private const val UNKNOWN_SYMBOL = "?"
 
 class CatViewHolder(
-    containerView: View,
-    private val imageLoader: ImageLoader
+    private val containerView: View,
+    private val imageLoader: ImageLoader,
+    private val onClickListener: CatAdapter.OnClickListener   // ✅ use CatAdapter.OnClickListener
 ) : RecyclerView.ViewHolder(containerView) {
 
-    // Views inside the container layout
     private val catBiographyView: TextView by lazy {
         containerView.findViewById(R.id.cat_biography)
     }
@@ -34,8 +34,10 @@ class CatViewHolder(
         containerView.findViewById(R.id.cat_photo)
     }
 
-    // Binding function
     fun bindData(cat: CatModel) {
+        containerView.setOnClickListener {
+            onClickListener.onItemClick(cat)   // ✅ now matches CatAdapter.OnClickListener
+        }
         imageLoader.loadImage(cat.imageUrl, catPhotoView)
         catNameView.text = cat.name
         catBreedView.text = when (cat.breed) {
