@@ -8,6 +8,7 @@ import com.example.lab_week_06.model.CatModel
 import com.example.lab_week_06.model.Gender
 import com.example.lab_week_06.model.CatBreed
 import androidx.appcompat.app.AlertDialog
+import androidx.recyclerview.widget.ItemTouchHelper
 
 class MainActivity : AppCompatActivity() {
     private val recyclerView: RecyclerView by lazy {
@@ -35,6 +36,9 @@ class MainActivity : AppCompatActivity() {
             LinearLayoutManager.VERTICAL, false
         )
 //Add data to the model list in the adapter
+        val itemTouchHelper = ItemTouchHelper(catAdapter.swipeToDeleteCallback)
+        itemTouchHelper.attachToRecyclerView(recyclerView)
+
         catAdapter.setData(
             listOf(
                 CatModel(
