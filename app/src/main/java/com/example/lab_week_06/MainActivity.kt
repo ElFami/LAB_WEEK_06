@@ -60,6 +60,55 @@ class MainActivity : AppCompatActivity() {
                     CatBreed.AmericanCurl, "Curious George",
                     "Award winning investigator",
                     "https://cdn2.thecatapi.com/images/bar.jpg"
+                ),
+                CatModel(
+                    Gender.Male,
+                    CatBreed.ExoticShorthair,
+                    "Shadow",
+                    "Always watching from the corner.",
+                    "https://cdn2.thecatapi.com/images/cdu.jpg"
+                ),
+                CatModel(
+                    Gender.Female,
+                    CatBreed.BalineseJavanese,
+                    "Luna",
+                    "Graceful and playful at the same time.",
+                    "https://cdn2.thecatapi.com/images/MTY3ODIyMQ.jpg"
+                ),
+                CatModel(
+                    Gender.Male,
+                    CatBreed.AmericanCurl,
+                    "Whiskers",
+                    "The troublemaker of the group.",
+                    "https://cdn2.thecatapi.com/images/bpc.jpg"
+                ),
+                CatModel(
+                    Gender.Unknown,
+                    CatBreed.ExoticShorthair,
+                    "Mittens",
+                    "Small but fierce hunter.",
+                    "https://cdn2.thecatapi.com/images/6qi.jpg"
+                ),
+                CatModel(
+                    Gender.Female,
+                    CatBreed.BalineseJavanese,
+                    "Cleo",
+                    "Loves to nap in the sun.",
+                    "https://cdn2.thecatapi.com/images/MTY3ODIyMg.jpg"
+                ),
+                CatModel(
+                    Gender.Male,
+                    CatBreed.AmericanCurl,
+                    "Oliver",
+                    "Curious and clever explorer.",
+                    "https://cdn2.thecatapi.com/images/8d9.jpg"
+                ),
+                CatModel(
+                    Gender.Female,
+                    CatBreed.ExoticShorthair,
+                    "Nala",
+                    "Sweet but sassy queen of the house.",
+                    "https://cdn2.thecatapi.com/images/MTY3ODIyNA.jpg"
                 )
             )
         )
